@@ -128,4 +128,6 @@ npm run preview
 
 ## Autor
 
+Estiven andres mosquera rivas 
+
 Proyecto desarrollado como ejercicio practico de interfaz con React, TypeScript y Vite.
