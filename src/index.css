@@ -1,0 +1,36 @@
+/* Importar una fuente moderna */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #1e293b;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  /* Fondo Gradiente Sutil para resaltar el cristal */
+  background: radial-gradient(circle at top left, #0e1629 0%, #171c35 100%);
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Reset básico para cajas */
+* {
+  box-sizing: border-box;
+}
