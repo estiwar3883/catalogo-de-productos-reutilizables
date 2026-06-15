@@ -1,25 +1,87 @@
 # Historia de Usuario M5.4S3
 
-Aplicacion frontend construida con React, TypeScript y Vite que muestra un catalogo de productos usando componentes reutilizables y animaciones con Framer Motion.
+Aplicación frontend desarrollada con React, TypeScript y Vite que muestra un catálogo de productos usando componentes reutilizables y animaciones con Framer Motion.
 
-## Descripcion
+## Descripción
 
-El proyecto presenta una interfaz tipo catalogo con tarjetas de productos, etiquetas visuales y botones de accion. Su objetivo es demostrar una estructura basica de componentes reutilizables, tipado con TypeScript y una experiencia visual mas dinamica gracias a las animaciones.
+Este proyecto presenta una interfaz tipo catálogo con tarjetas de productos, etiquetas visuales y botones de acción. Está pensado como una demostración de:
 
-## Tecnologias usadas
+- componentes reutilizables
+- tipado con TypeScript
+- animaciones con Framer Motion
+- estructura sencilla y fácil de extender
+
+## Tecnologías usadas
 
 - React 18
 - TypeScript 5
 - Vite 5
 - Framer Motion
 
-## Caracteristicas
+## Requisitos previos
 
-- Catalogo de productos renderizado desde datos locales.
-- Componentes reutilizables como `Card`, `Button` y `Badge`.
-- Tipado centralizado para las props en `src/types/ui.ts`.
-- Animaciones de entrada con `Framer Motion`.
-- Estructura simple y facil de extender.
+Asegúrate de tener instalado en tu sistema:
+
+- Node.js 18 o superior
+- npm 9 o superior
+
+## Instalación
+
+1. Clona el repositorio:
+
+```bash
+git clone https://github.com/estiwar3883/Historia-de-usuario-S3.git
+```
+
+2. Entra en la carpeta del proyecto:
+
+```bash
+cd Historia-de-usuario-S3
+```
+
+3. Instala las dependencias:
+
+```bash
+npm install
+```
+
+## Ejecución en desarrollo
+
+Para iniciar el servidor local de desarrollo, ejecuta:
+
+```bash
+npm run dev
+```
+
+Abre tu navegador en la dirección que muestre Vite, normalmente:
+
+```text
+http://localhost:5173
+```
+
+## Compilación para producción
+
+Para generar una versión optimizada del proyecto:
+
+```bash
+npm run build
+```
+
+Los archivos de salida se generan en la carpeta `dist/`.
+
+## Vista previa de producción
+
+Para ver la build de producción en un servidor local:
+
+```bash
+npm run preview
+```
+
+## Scripts disponibles
+
+- `npm run dev`: inicia el servidor de desarrollo.
+- `npm run build`: compila el proyecto y genera la build de producción.
+- `npm run preview`: sirve localmente la build generada.
 
 ## Estructura del proyecto
 
@@ -48,86 +110,14 @@ El proyecto presenta una interfaz tipo catalogo con tarjetas de productos, etiqu
 `-- README.md
 ```
 
-## Requisitos
-
-Antes de ejecutar el proyecto, asegurate de tener instalado:
-
-- Node.js 18 o superior
-- npm 9 o superior
-
-## Instalacion
-
-1. Clona el repositorio:
-
-```bash
-git clone https://github.com/estiwar3883/Historia-de-usuario-S3.git
-```
-
-2. Entra a la carpeta del proyecto:
-
-```bash
-cd Historia-de-usuario-S3
-```
-
-3. Instala las dependencias:
-
-```bash
-npm install
-```
-
-## Ejecucion en desarrollo
-
-Para iniciar el servidor local de desarrollo:
-
-```bash
-npm run dev
-```
-
-Luego abre en el navegador la URL que muestre Vite, normalmente:
-
-```text
-http://localhost:5173
-```
-
-## Compilacion para produccion
-
-Para generar la version optimizada:
-
-```bash
-npm run build
-```
-
-Los archivos finales se generaran en la carpeta `dist/`.
-
-## Vista previa de produccion
-
-Para levantar localmente la build generada:
-
-```bash
-npm run preview
-```
-
-## Scripts disponibles
-
-- `npm run dev`: inicia el servidor de desarrollo.
-- `npm run build`: compila TypeScript y genera la build de produccion.
-- `npm run preview`: sirve localmente la build generada.
-
 ## Componentes principales
 
-- `Card`: contenedor visual para cada producto del catalogo.
-- `Button`: boton configurable por variante y tamano.
-- `Badge`: etiqueta visual para estados como "Nuevo" o "En Oferta".
-
-## Posibles mejoras
-
-- Cargar productos desde una API o archivo JSON.
-- Agregar manejo de estado para carrito de compras.
-- Incorporar pruebas unitarias y de componentes.
-- Separar estilos y configuracion visual en una arquitectura mas escalable.
+- `Card`: tarjeta de producto con información visual.
+- `Button`: botón reutilizable para acciones.
+- `Badge`: etiqueta visual para estados como "Nuevo" o "Oferta".
 
 ## Autor
 
-Estiven andres mosquera rivas 
+Estiven Andrés Mosquera Rivas
 
-Proyecto desarrollado como ejercicio practico de interfaz con React, TypeScript y Vite.
+Proyecto desarrollado como ejercicio práctico de interfaz con React, TypeScript y Vite.
